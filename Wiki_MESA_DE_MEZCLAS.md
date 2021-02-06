@@ -140,7 +140,7 @@
 ### d-Indicador de sobrecargas "Overload Indicator")
 #### Está etapa en la mesa de mezclas es opcional, su función principal es avisarnos cuando hay una sobrecarga en mi canal, este aviso no lo notificará a través de un led. Este led se encenderá cuando la tensión sea mayor a 3V o cuando esté por encima de los 6 Db. Esto sucederá cuando el transistor del esquema se excite. 
 #### Esté circuito se compone principalmente de dos amplificadores 1458 y del transistor BC549.
-https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/OVERLOAD.PNG 
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/OVERLOAD.PNG )
 CAJA PROTECTORA
 
 Nuestra caja se hizo parte de madera y parte de metacrilato.
