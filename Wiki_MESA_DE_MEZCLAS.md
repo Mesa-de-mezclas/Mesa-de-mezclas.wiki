@@ -263,7 +263,7 @@
 
 ## 8.- Conclusiones:
 
-A pesar de ser un reto desafiante, ha sido agradable para todos trabajar en este proyecto. Nos ha aportado conocimientos que hemos obtenido unos de otros.
+###A pesar de ser un reto desafiante, ha sido agradable para todos trabajar en este proyecto. 
 
 
 
