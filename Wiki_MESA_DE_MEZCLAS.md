@@ -183,20 +183,18 @@
 #### Todos los Proteus que hemos utilizado están subidos también a esta plataforma, pero aun así explicaremos un poco como hemos hecho todo. También subiremos el instalador de Proteus.
 
 #### Os dejamos un vídeo de como usar Proteus por si queréis hacer vuestro propio diseño de este proyecto:
-[Proteus](https://www.youtube.com/watch?v=zb5OJxtPjvw](https://www.youtube.com/watch?v=zb5OJxtPjvw)
+(https://www.youtube.com/watch?v=zb5OJxtPjvw)
 #### En caso de que queráis modificar la PCB o hacer una nueva, aquí tenéis un vídeo de está explicación
-[PCB](https://www.youtube.com/watch?v=XJa_qg5qkqw&feature=emb_logo&ab_channel=KrissElectronics)
+(https://www.youtube.com/watch?v=XJa_qg5qkqw&feature=emb_logo&ab_channel=KrissElectronics)
 
 ### Después si queremos hacer una PCB, para poder pasarla al Circuit Cam los pasos son los siguientes:  
 #### 1-Le daremos al icono rojo que aparece debajo de design.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/1.PNG)
 
-![](RackMultipart20210205-4-pet1t6_html_edc303760c5283d4.png)
-
-Aparecerá una nueva página en negro donde habrá que hacer la PCB. Dejamos un video de un ejemplo de como hacer una PCB ( [https://youtu.be/78GVsMHJnPg](https://youtu.be/78GVsMHJnPg) )
-
-Una vez terminada la PCB, hay que sacar los ficheros para poder llevarlo al Circuit Cam. Para ello, hay que clicar `Output´ (que está arriba a la izquierda), darle a `Generate Gerber/Excellon file´, le damos a Yes, y aparecerá una pantalla como la de a continuación.
-
-![](RackMultipart20210205-4-pet1t6_html_c909ba6a4b857e58.png)
+#### Aparecerá una nueva página en negro donde habrá que hacer la PCB. 
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/2.PNG)
+#### Una vez terminada la PCB, hay que sacar los ficheros para poder llevarlo al Circuit Cam. Para ello, hay que clicar `Output´ (que está arriba a la izquierda), darle a `Generate Gerber/Excellon file´, le damos a Yes, y aparecerá una pantalla como la de a continuación.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/3.PNG)
 
 A continuación nos saldrá la pantalla donde podemos escoger donde guardar nuestros archivos.
 
