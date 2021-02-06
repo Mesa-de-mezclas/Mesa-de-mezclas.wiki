@@ -261,7 +261,7 @@
 
 ### d.- Carcasa de fuera de madera: La carcasa para la mesa de mezclas, en nuestro proyecto se hizo de aluminio, aunque en un principio nuestra idea fue hacerla de madera, ya que no es conductora, y además la mesa quedaría con un estilo más clásico. También tuvimos la idea de imprimir la carcasa en una impresora 3D, pero no tuvimos tiempo suficiente para aprender a diseñar la caja en el programa 3D y para imprimirla. Todas las mesas que veíamos en internet eran de plástico o de algún metal, con un estilo moderno, así que al final decidimos hacerla de aluminio, y lo más parecido al resto de mesas que se venden.
 
-**8.- Conclusiones:
+## 8.- Conclusiones:
 
 A pesar de ser un reto desafiante, ha sido agradable para todos trabajar en este proyecto. Nos ha aportado conocimientos que hemos obtenido unos de otros.
 
