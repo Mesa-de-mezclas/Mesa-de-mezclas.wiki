@@ -194,31 +194,31 @@
 #### 2-Aparecerá una nueva página en negro donde habrá que hacer la PCB. 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/2.PNG)
 #### 3-Una vez terminada la PCB, hay que sacar los ficheros para poder llevarlo al Circuit Cam. Para ello, hay que clicar `Output´ (que está arriba a la izquierda), darle a `Generate Gerber/Excellon file´, le damos a Yes, y aparecerá una pantalla como la de a continuación.
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/3.PNG)
+
 
 #### 4-A continuación nos saldrá la pantalla donde podemos escoger donde guardar nuestros archivos.
 
 #### 5-Abrimos el Circuit Cam (pondremos link también para poder descargarlo)
 
 #### 6-Una vez abierto, tenemos que clicar en el icono que aparece en la imagen siguiente, para ir poniendo las capas de nuestra placa.
-
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/4.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/3.PNG)
 
 #### 7-Cuando clicamos nos aparecerá esta pantalla:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/4.PNG)
 
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/5.PNG)
+
 
 #### 8-Clicamos en Bottom Copper.GBR y aparecerá esta pantalla:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/5.PNG)
 
-https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/6.PNG
 #### 9-En el apartado de capas, tenemos que buscar la que ponga Bottom Layer, y le damos a Importar.
 
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/7.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/6.PNG)
 
 #### 10-Si tenéis Circuit Cam pirata, os saltará un error, pero le dais a aceptar y la capa se habrá hecho igualmente.
 #### Saldrá algo tal que así:
 
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/8.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/7.PNG)
 
 #### 11- Se hace los mismo con el resto de capas en este orden:
 
@@ -229,16 +229,15 @@ https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/6.PNG
 ##### 3.- Drill Top-Bot → DrillPlated
 
 #### 12-Una vez terminadas estas capas, se hace el contorno para el recorte. Para ello se la da al icono de al lado del que hemos clicado antes.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/8.PNG)
+
+#### 13-En la pantalla que aparece a continuación yo recomiendo poner las siguientes características y después hay que clicar en `Ejecutar´.
+
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/9.PNG)
 
-En la pantalla que aparece a continuación yo recomiendo poner las siguientes características y después hay que clicar en `Ejecutar´.
+#### 14-Por último aislamos todas las capas dándole al botón indicado en azul, y guardamos nuestro proyecto dándole al botón indicado en morado. Se nos formarán dos archivos, pero el que se usa para la LPKF es el archivo .LMD
 
-![](RackMultipart20210205-4-pet1t6_html_fb8f1286b62b6ca4.png)
-
-Por último aislamos todas las capas dándole al botón indicado en azul, y guardamos nuestro proyecto dándole al botón indicado en morado. Se nos formarán dos archivos, pero el que se usa para la LPKF es el archivo .LMD
-
-![](RackMultipart20210205-4-pet1t6_html_e953ff2b2ea9abac.png)
-
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/10.PNG)
 **5.- Como hicimos el proyecto**
 
 Para
