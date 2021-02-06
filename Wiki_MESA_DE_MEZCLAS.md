@@ -191,50 +191,45 @@
 #### 1-Le daremos al icono rojo que aparece debajo de design.
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/1.PNG)
 
-#### Aparecerá una nueva página en negro donde habrá que hacer la PCB. 
+#### 2-Aparecerá una nueva página en negro donde habrá que hacer la PCB. 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/2.PNG)
-#### Una vez terminada la PCB, hay que sacar los ficheros para poder llevarlo al Circuit Cam. Para ello, hay que clicar `Output´ (que está arriba a la izquierda), darle a `Generate Gerber/Excellon file´, le damos a Yes, y aparecerá una pantalla como la de a continuación.
+#### 3-Una vez terminada la PCB, hay que sacar los ficheros para poder llevarlo al Circuit Cam. Para ello, hay que clicar `Output´ (que está arriba a la izquierda), darle a `Generate Gerber/Excellon file´, le damos a Yes, y aparecerá una pantalla como la de a continuación.
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/3.PNG)
 
-A continuación nos saldrá la pantalla donde podemos escoger donde guardar nuestros archivos.
+#### 4-A continuación nos saldrá la pantalla donde podemos escoger donde guardar nuestros archivos.
 
-Circuit Cam: Con este programa podremos hacer el archivo para poder fresar después en una fresadora (LPKF).
+#### 5-Abrimos el Circuit Cam (pondremos link también para poder descargarlo)
 
-Abrimos el Circuit Cam (pondremos link también para poder descargarlo)
+#### 6-Una vez abierto, tenemos que clicar en el icono que aparece en la imagen siguiente, para ir poniendo las capas de nuestra placa.
 
-Una vez abierto, tenemos que clicar en el icono que aparece en la imagen siguiente, para ir poniendo las capas de nuestra placa.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/4.PNG)
 
-![](RackMultipart20210205-4-pet1t6_html_116ac18aeef3eec8.png)
+#### 7-Cuando clicamos nos aparecerá esta pantalla:
 
-Cuando clicamos nos aparecerá una pantalla como la siguiente:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/5.PNG)
 
-![](RackMultipart20210205-4-pet1t6_html_1cfaa249785cd876.png)
+#### 8-Clicamos en Bottom Copper.GBR y aparecerá esta pantalla:
 
-Clicamos en Bottom Copper.GBR y aparecerá esta pantalla:
+https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/6.PNG
+#### 9-En el apartado de capas, tenemos que buscar la que ponga Bottom Layer, y le damos a Importar.
 
-![](RackMultipart20210205-4-pet1t6_html_3122ac607640a15d.png)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/7.PNG)
 
-En el apartado de capas, tenemos que buscar la que ponga Bottom Layer, y le damos a Importar.
+#### 10-Si tenéis Circuit Cam pirata, os saltará un error, pero le dais a aceptar y la capa se habrá hecho igualmente.
+#### Saldrá algo tal que así:
 
-![](RackMultipart20210205-4-pet1t6_html_920d3eca554e28a6.png)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/8.PNG)
 
-Si tenéis Circuit Cam pirata, os saltará un error, pero le dais a aceptar y la capa se habrá hecho igualmente.
+#### 11- Se hace los mismo con el resto de capas en este orden:
 
-Saldrá algo tal que así:
+##### 1.- Bottom Copper → Bottom Layer
 
-![](RackMultipart20210205-4-pet1t6_html_d4fbf2e4c64c21d9.png)
+##### 2.- Top Cooper → Top Layer
 
-Se hace los mismo con el resto de capas en este orden:
+##### 3.- Drill Top-Bot → DrillPlated
 
-1.- Bottom Copper → Bottom Layer
-
-2.- Top Cooper → Top Layer
-
-3.- Drill Top-Bot → DrillPlated
-
-Una vez terminadas estas capas, se hace el contorno para el recorte. Para ello se la da al icono de al lado del que hemos clicado antes.
-
-![](RackMultipart20210205-4-pet1t6_html_7c38645689fe538b.png)
+#### 12-Una vez terminadas estas capas, se hace el contorno para el recorte. Para ello se la da al icono de al lado del que hemos clicado antes.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/9.PNG)
 
 En la pantalla que aparece a continuación yo recomiendo poner las siguientes características y después hay que clicar en `Ejecutar´.
 
