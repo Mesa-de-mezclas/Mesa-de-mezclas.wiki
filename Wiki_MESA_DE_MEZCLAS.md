@@ -12,13 +12,15 @@
 
 ## 2.- Cómo funciona una mesa de mezclas (con sus partes)
 
-### a- Micrófono y preamplificación
+### a- Entrada de audio
 
-### b- Control de tono
+### b-Preamplificación
 
-### c- Fader y módulo de panorama
+### c- Control de tono
 
-### d- Indicador de sobrecarga overload indicator
+### d- Fader y módulo de panorama
+
+### e- Indicador de sobrecarga overload indicator
 
 ## 3.-Prototipo y diseño del chasis
 
@@ -86,11 +88,13 @@
 
 #### Segundo switch: Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos si uno está muy cerca del otro, es posible que se solapen esto hace que las señales se anulen entre sí. Para que esto no pase la señal de un micrófono se desfasa 180º.
 
-CONTROL DE TONO
+![sw2](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/sw2.PNG)
 
-Para explicar el funcionamiento, se descompone en dos partes: el circuito que equivale al amplificador operacional y por otro lado el circuito de los filtros.
+### b.-Preamplificación
 
-![](RackMultipart20210205-4-pet1t6_html_6de6735750b1682e.png)
+####
+
+
 
 - Circuito de amplificación: Se basa en un amplificador no invertido.
 
