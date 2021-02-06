@@ -173,7 +173,7 @@
 ### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
 #### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
 
-## 4.- Programas que hemos utilizado**
+## 4.- Programas que hemos utilizado
 
 ### Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer. 
 ### Además, hay un apartado en el proteus donde podemos hacer una PCB y descargar todas las capas que compone el  archivo.
@@ -238,35 +238,32 @@
 #### 14-Por último aislamos todas las capas dándole al botón indicado en azul, y guardamos nuestro proyecto dándole al botón indicado en morado. Se nos formarán dos archivos, pero el que se usa para la LPKF es el archivo .LMD
 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/10.PNG)
-**5.- Como hicimos el proyecto**
+## 5.- Como hicimos el proyecto
+### 1-Inicialmente nos hicimos una planificación del proyecto
+### 2-El siguiente paso fue hacer las simulaciones en proteus de la estapas y partes individuales del canal y demás circuitos cómo, el máster y el overload.
+### 3-Cuando todas las simulaciones funcionen se realizarán las PCBs de cada circuito, tomando en cuenta que queríamos que los potenciómetros y Swiches no estuvieran en la propia placa y así que ocupara menos espacio la placa.
+### 4-Habiendo echo todos los diseños, importaremos las distintas capas de cada placa al Circuit Cam.
+### 5-Una vez obtenido el LMD del Circuit Cam fresaríamos la placa en el LPKF.
+### 6- Después de haberse fresado faltaría soldar correctamente cada componente a la placa, evitando lo mínimos cortos y puentes posibles.
+### 7- Después de soldarlo todo correctamente lo conectaríamos a la fuente correctamente y miraríamos los posibles errores que puedan suceder corrigiendo con paciencia uno por uno.
 
-Para
+## 6.- Fotos de nuestro prototipo final
 
-**6.- Fotos de nuestro prototipo final**
+## 7.- Futuras mejoras
 
-**7.- Futuras mejoras**
+### Mediante este apartado explicaremos los cambios que se podrían hacer para tener una mejor funcionalidad del proyecto.
 
-Mediante este apartado explicaremos los cambios que se podrían hacer para tener una mejor funcionalidad del proyecto.
+### a.-WIFI/Bluetooth: Pensamos que la mesa podría tener incorporada un chip de Wifi o Bluetooth para así conectar el móvil a la mesa y poner la música que uno quiera.
 
-**WIFI/Bluetooth**
+### b.- Fuente de alimentación Phantom: La mesa de mezclas tiene un preamplificador. Para alimentar este preamplificador se puede usar el phantom power que proviene de una unidad externa. La idea detrás de esto es que la mesa no necesite una fuente de alimentación propia, haciendo además que disminuya el tamaño, el peso y la practicidad general de la mesa. La denominación proviene del hecho de que la alimentación es «invisible» es decir que se encuentra dentro del dispositivo al que vamos a conectar la mesa y no por fuera o como parte de la mesa.
 
-Pensamos que la mesa podría tener incorporada un chip de Wifi o Bluetooth para así conectar el móvil a la mesa y poner la música que uno quiera.
+### c.-Poner un conector USB: Se podría añadir a la mesa un conector USB.
 
-**Fuente de alimentación Phantom**
+### d.- Carcasa de fuera de madera: La carcasa para la mesa de mezclas, en nuestro proyecto se hizo de aluminio, aunque en un principio nuestra idea fue hacerla de madera, ya que no es conductora, y además la mesa quedaría con un estilo más clásico. También tuvimos la idea de imprimir la carcasa en una impresora 3D, pero no tuvimos tiempo suficiente para aprender a diseñar la caja en el programa 3D y para imprimirla. Todas las mesas que veíamos en internet eran de plástico o de algún metal, con un estilo moderno, así que al final decidimos hacerla de aluminio, y lo más parecido al resto de mesas que se venden.
 
-La mesa de mezclas tiene un preamplificador. Para alimentar este preamplificador se puede usar el phantom power que proviene de una unidad externa. La idea detrás de esto es que la mesa no necesite una fuente de alimentación propia, haciendo además que disminuya el tamaño, el peso y la practicidad general de la mesa. La denominación proviene del hecho de que la alimentación es «invisible» es decir que se encuentra dentro del dispositivo al que vamos a conectar la mesa y no por fuera o como parte de la mesa.
-
-**Poner un conector USB**
-
-Se podría añadir a la mesa un conector USB.
-
-**Carcasa de fuera de madera**
-
-La carcasa para la mesa de mezclas, en nuestro proyecto se hizo de aluminio, aunque en un principio nuestra idea fue hacerla de madera, ya que no es conductora, y además la mesa quedaría con un estilo más clásico. También tuvimos la idea de imprimir la carcasa en una impresora 3D, pero no tuvimos tiempo suficiente para aprender a diseñar la caja en el programa 3D y para imprimirla. Todas las mesas que veíamos en internet eran de plástico o de algún metal, con un estilo moderno, así que al final decidimos hacerla de aluminio, y lo más parecido al resto de mesas que se venden.
-
-**8.- Conclusiones**
+**8.- Conclusiones:
 
 A pesar de ser un reto desafiante, ha sido agradable para todos trabajar en este proyecto. Nos ha aportado conocimientos que hemos obtenido unos de otros.
 
-Al reunir todos los procesos, podemos concluir que el proceso ha sido positivo en todos los aspectos. El trabajo realizado ha dado como resultado una variada mesa de mezclas.
+
 
