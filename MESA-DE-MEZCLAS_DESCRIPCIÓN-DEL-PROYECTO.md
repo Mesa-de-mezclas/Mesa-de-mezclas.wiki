@@ -57,6 +57,8 @@
 
 ### a.- MICRÓFONO Y PREAMPLIFICACIÓN
 
+### Conexionado entradas:
+
 #### Para el micrófono se ha puesto un conector XLR o Jac ya que son para insertar cables con señal balanceada, es decir, el bus tiene tres conectores. En un conductor se manda la señal de audio (positivo o Hot) y en el otro se manda la misma señal, pero de forma invertida es decir, con un desfase de 180º (negativo o Cold), el tercer conductor sería la tierra de nuestra entrada de audio. 
 
 ##### En está imagen podéis ver el conexionado de los extremos del cable XLR
@@ -71,16 +73,15 @@
 #### Con este tipo de conexión logramos eliminar el ruido y obtener un audio de mayor volumen y amplitud, que se logra de la siguiente manera: al momento de conectar el cable a un preamplificador, el equipo invierte la señal que viene en el conductor &quot;Cold&quot; convirtiéndola en una señal igual a la señal &quot;Hot&quot;, con la característica de que el ruido que lleva se queda en la misma forma.
 
 #### El equipo suma la señal del conductor &quot;Hot&quot; con la señal &quot;Cold&quot;, el resultado es una señal de audio del doble de amplitud y una cancelación de ruido, ya que están en sentido contrario. Con la siguiente imagen vemos de forma gráfica lo que sucede:
+![Hot y COLD](https://ickrom.com.mx/wp-content/uploads/2016/07/suma_se%C3%B1ales.jpg)
 
 ![](RackMultipart20210205-4-pet1t6_html_7e812fab18ce96f4.jpg)
 
-En la preamplificación tenemos dos switches:
+### En la preamplificación tenemos dos switches:
 
-**Primer switch:** Se encarga de conmutar la señal. Si se quiere conectar un instrumento de línea, se activa el switch para el otro lado, la señal hot pasa por R5 y la señal cold pasa por R6, y además, se quedan Cold y hot conectados entre ellos. En esa configuración se consigue un desgaste de 20dB.
+#### Primer switch:Se encarga de conmutar la señal. Si se quiere conectar un instrumento de línea, se activa el switch para el otro lado, la señal hot pasa por R5 y la señal cold pasa por R6, y además, se quedan Cold y hot conectados entre ellos. En esa configuración se consigue un desgaste de 20dB. O dicho de otra forma, a la hora de conectar un instrumento con una tensión mayor se activa una resistencia adicional para que nuestro circuito pueda soportarla.
 
-
-
-**Segundo switch:** Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos es posible que se solapen si uno está muy cerca del otro y se consigue un sonido desagradable, que hace que se anulen entre sí. Para que esto no pase la señal de un micrófono se invierte y todos las partes del sonido se recogen.
+#### Segundo switch: Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos si uno está muy cerca del otro, es posible que se solapen esto hace que las señales se anulen entre sí. Para que esto no pase la señal de un micrófono se desfasa 180º.
 
 CONTROL DE TONO
 
