@@ -22,6 +22,8 @@
 
 ### e- Indicador de sobrecarga overload indicator
 
+### f-Master
+
 ## 3.-Prototipo y diseño del chasis
 
 ### a-Planos y medidas
@@ -104,35 +106,41 @@
 
 ![ina](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA217.PNG)
 
-#### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito.
+#### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito. Este potenciómetro tendrá que ser de 10 Ks.
 
 ### C-Módulo de tono
 ![cc](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/M%C3%93DULO_TONO.PNG) 
+#### Para esté circuito necesitaremos 2 amplificadores operacionales un NE5534 y un TL072
 #### En está etapa todos los potenciómetros serán linéales.
-#### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5) podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal.
+#### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks.  
 ![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
-#### De la misma manera en este circuito contamos con un potenciómetro adicional con el cual podremos balancear la señal en caso de que esté en el punto medio:
+#### De la misma manera en este circuito contamos con un potenciómetro adicional de 1M, con el cual, podremos balancear la señal en caso de que esté en el punto medio:
 #### -bajo-medio
 #### -medio-alto 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/MEDIO_TONO.PNG)
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/GR%C3%81FICO_TONO.PNG)
 
-#### En cuanto a las frecuencia que se adecua a cada etapa aquí tenéis un resumido esquema de estás fecuencias:
+#### En cuanto a las frecuencia que se adecua a cada etapa aquí tenéis un resumido esquema de estás frecuencias:
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/tono_hz.PNG)
-FADER Y MÓDULO DE PANORAMA
+#### -Azul: Bajos
+#### -Verde musgo: Medíos
+#### -Rojo: Altos
+#### -Verde pino: Potenciómetro balance (Bajo-Medio) y (Medio-Alto)
 
-El volumen de la señal se controla con el fader VR1. Su cursor está conectado a la entrada positiva del amplificador operacional. El potenciómetro debe ser logarítmico, y el lado con mayor resistencia en el potenciómetro debe estar en la parte superior para igualar las variaciones de resistencia con las mayores diferencias de presión en volúmenes altos.
+### c.-Fader y módulo de panorama
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/FADER.PNG?raw=true)
+### Para está etapa utilizaremos el amplificador NE5534 y dos amplificadores un fader(logarítmico) y un potenciómetro lineal los dos de 10Ks.
+#### El volumen de la señal se controla con el fader VR1 el cual es un potenciómetro logarítmico . Su cursor está conectado a la entrada positiva del amplificador operacional. El potenciómetro debe ser logarítmico, y el lado con mayor resistencia en el potenciómetro debe estar en la parte superior para igualar las variaciones de resistencia con las mayores diferencias de presión en volúmenes altos. Su función principal es controlar el volumen del canal.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/VOLUMEN.PNG?raw=true) 
 
-La salida es Vout = ((R2 + R3) / R3) • Vin = 2 • Como es Vin, la señal de entrada será dos veces mayor.
+#### Con el potenciómetro panorámico VR2 se puede enviar la señal a los canales izquierdo y derecho, en la proporcionalidad deseada. En resumen, Rv1 tiene la función de subir o bajar el volumen de nuestra señal y Rv2 tiene la función de dar prioridad al canal izquierdo o canal derecho de audio.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/L_R.PNG?raw=true)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/L_R_GRAFICO.PNG?raw=true)
 
-Con el potenciómetro panorámico VR2 se puede enviar la señal a los canales izquierdo y derecho, en la proporcionalidad deseada.
-
-En resumen, Rv1 tiene la función de subir o bajar el volumen de nuestra señal y Rv2 tiene la función de dar prioridad al canal izquierdo o canal derecho de audio.
-
-INDICADOR DE SOBRECARGA O `OVERLOAD INDICADOR´
-
-Para ello vamos a usar un led para que sea visible para el usuario, que está habiendo una sobrecarga. Este led se encenderá cuando la tensión sea mayor a 45V o cuando esté por encima de los 6 Db.
-
+### d-Indicador de sobrecargas "Overload Indicator")
+#### Está etapa en la mesa de mezclas es opcional, su función principal es avisarnos cuando hay una sobrecarga en mi canal, este aviso no lo notificará a través de un led. Este led se encenderá cuando la tensión sea mayor a 3V o cuando esté por encima de los 6 Db. Esto sucederá cuando el transistor del esquema se excite. 
+#### Esté circuito se compone principalmente de dos amplificadores 1458 y del transistor BC549.
+https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/OVERLOAD.PNG 
 CAJA PROTECTORA
 
 Nuestra caja se hizo parte de madera y parte de metacrilato.
