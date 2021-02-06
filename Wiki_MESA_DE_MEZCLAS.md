@@ -23,6 +23,7 @@
 ### e- Indicador de sobrecarga overload indicator
 
 ### f-Master
+### g-Salida circuito
 
 ## 3.-Prototipo y diseño del chasis
 
@@ -127,7 +128,7 @@
 #### -Rojo: Altos
 #### -Verde pino: Potenciómetro balance (Bajo-Medio) y (Medio-Alto)
 
-### c.-Fader y módulo de panorama
+### d.-Fader y módulo de panorama
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/FADER.PNG?raw=true)
 ### Para está etapa utilizaremos el amplificador NE5534 y dos amplificadores un fader(logarítmico) y un potenciómetro lineal los dos de 10Ks.
 #### El volumen de la señal se controla con el fader VR1 el cual es un potenciómetro logarítmico . Su cursor está conectado a la entrada positiva del amplificador operacional. El potenciómetro debe ser logarítmico, y el lado con mayor resistencia en el potenciómetro debe estar en la parte superior para igualar las variaciones de resistencia con las mayores diferencias de presión en volúmenes altos. Su función principal es controlar el volumen del canal.
@@ -137,50 +138,57 @@
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/L_R.PNG?raw=true)
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/L_R_GRAFICO.PNG?raw=true)
 
-### d.-Indicador de sobrecargas "Overload Indicator")
+### e.-Indicador de sobrecargas "Overload Indicator")
 #### Está etapa en la mesa de mezclas es opcional, su función principal es avisarnos cuando hay una sobrecarga en mi canal, este aviso no lo notificará a través de un led. Este led se encenderá cuando la tensión sea mayor a 3V o cuando esté por encima de los 6 Db. Esto sucederá cuando el transistor del esquema se excite. 
 #### Esté circuito se compone principalmente de dos amplificadores 1458 y del transistor BC549.
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/OVERLOAD.PNG )
-### e.-Master:
+### f.-Master:
 #### Para está etapa necesitaremos dos amplificadores NE5532, un potenciómetro(a poder ser logarítmico) de 47K y dos faders a su salida de 10ks.
 #### Este circuito es esencial para que esto lo podamos llamar mesa de mezclas, es la ultima etapa, al unir todas las salidas de los canales, por una parte el oído derecho Right(R) y por otra parte el oido izquierdo Left(L). 
 #### Además de unir todos los canales manipula la ganancia de las entradas L y R en el circuito a través de un potenciómetro tándem.
 #### Al final de este circuito también disponemos con dos fadders los cuales, le van ha dar o quitar prioridad auditiva a cada entrada L o R independientemente.
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/Master.PNG?raw=true)
-CAJA PROTECTORA
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/Master.PNG)
+### g.-Salida Circuito:
+#### La salida de nuestro circuito será mediante conectores RCA. El conexionado se haría de esta forma:
+![](https://img-aws.ehowcdn.com/750x500/cpi.studiod.com/ehowmedia/a04/nk/c4/solder-rca-connectors-1.2-800x800.jpg)
+#### -Rojo:Señal
+#### -Negro:GND
+## 3- Prototipo y diseño del chasis
+### Nuestra caja está echa parte de madera y parte de metacrilato.
 
-Nuestra caja se hizo parte de madera y parte de metacrilato.
+### La parte  trasera, los 3 laterales son de metraquilato
+### La partes restantes es decir, el lateral superior y la parte delantera son de madera.
+#### -El lateral superior tiene los conectores  de alimentación y el interruptor
+#### - En la parte delantera tendrá los conectores XLR/Jack(3unid), Switches(4unid), Salidas RCA(2unid) más todos los potencimetros anteriormente mencionados:10K log(3 unid), 10K lineal (12 unid), Faders(5 unid), 1M lineal(3 unid), 47K tamden log o lin (1 unid).
 
-La parte de abajo iba a ser lisa, un lateral llevaría los conectores XLR, Switch y alimentación, y la parte de arriba llevaría los canales. Estos canales estarían anclados por tornillos . El resto de placas irían dentro de la caja por lo que no se ven.
+#### Estás serían las medidas de nuestra caja:
 
-Para empezar, se decidió los canales superiores y el lateral donde iban colocados el conector de alimentación, el switch de ON/OFF y los conectores XLR, iban a ser de madera.
 
-Para hacerlas, se cogen las medidas de altura, anchura y profundidad de los conectores y así sacas todas las medidas de la placa lateral.
+## 3.- Componentes importantes/distintos
 
-Sin embargo, para la placa de abajo, se tienen que sacar las medidas de la placa superior primero, y lo que midan la profundidad de los conectores de la placa lateral se suma a cuánto mide la placa superior y así salen las medidas de la inferior.
+### a.- Potenciómetros logarítmicos/lineales:
+#### Logarítmicos:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
+#### -Lineales: En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
+### b.- Fadder: Estos potenciómetros también son logarítmicos pero su patillaje es distinto. A la hora del conexionado es otro apartado a tomar en cuenta.
+### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
+#### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
 
-La medida de los canales se cogen midiendo el fader y los 6 potenciómetros que se verán arriba.
+## 4.- Programas que hemos utilizado**
 
-Por último los laterales que faltan, se hicieron de metacrilato, para que se viese la electrónica interior.
+### Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer. 
+### Además, hay un apartado en el proteus donde podemos hacer una PCB y descargar todas las capas que compone el  archivo.
+### CircuitCam: Cuando hallamos descargado estas capas anteriormente mencionadas podremos unificarlas en esté programa y hacer alguna pequeña modificación como un recorte al rededor de la placa o poner alguna nomenclatura en la propia placa.  
+### LPKF: Es la fresadora que hemos usado, una vez unificado el archivo en el CircuitCam nos lo pasará a formato .LMD y entoncen podremos fresarlo en está maquina. 
 
-Nuestra caja midió lo siguiente:
+#### Todos los Proteus que hemos utilizado están subidos también a esta plataforma, pero aun así explicaremos un poco como hemos hecho todo. También subiremos el instalador de Proteus.
 
-**3.- Componentes importantes/distintos**
+#### Os dejamos un vídeo de como usar Proteus por si queréis hacer vuestro propio diseño de este proyecto:
+[Proteus](https://www.youtube.com/watch?v=zb5OJxtPjvw](https://www.youtube.com/watch?v=zb5OJxtPjvw)
+#### En caso de que queráis modificar la PCB o hacer una nueva, aquí tenéis un vídeo de está explicación
+[PCB](https://www.youtube.com/watch?v=XJa_qg5qkqw&feature=emb_logo&ab_channel=KrissElectronics)
 
-- Fader
-- Potenciómetros logarítmicos/lineales:
-Logarítmico:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. 
-- Switches
-
-**4.- Programas que hemos utilizado**
-
-Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer, además, hay un apartado donde podemos hacer una PCB y descargar el archivo en modo que podamos hacerlo en CircuitCam, y así poder fresar en una LPKF con un archivo .lmd.
-
-Todos los Proteus que hemos utilizado están subidos también a esta plataforma, pero aun así explicaremos un poco como hemos hecho todo. También subiremos el instalador de Proteus.
-
-En el Proteus tenemos que hacer el esquema que queremos hacer ( os dejamos un vídeo de como usar Proteus por si no sabeis [https://www.youtube.com/watch?v=zb5OJxtPjvw](https://www.youtube.com/watch?v=zb5OJxtPjvw) )
-
-Después si queremos hacer una PCB, tenemos que darle al icono rojo que aparece debajo de design.
+### Después si queremos hacer una PCB, para poder pasarla al Circuit Cam los pasos son los siguientes:  
+#### 1-Le daremos al icono rojo que aparece debajo de design.
 
 ![](RackMultipart20210205-4-pet1t6_html_edc303760c5283d4.png)
 
