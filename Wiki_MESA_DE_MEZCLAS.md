@@ -60,7 +60,7 @@
 ### a.- MICRÓFONO Y PREAMPLIFICACIÓN
 
 ### Conexionado entradas:
-
+![ENTRADA_AUDIO](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/ENTRADA_AUDIO.PNG)
 #### Para el micrófono se ha puesto un conector XLR o Jac ya que son para insertar cables con señal balanceada, es decir, el bus tiene tres conectores. En un conductor se manda la señal de audio (positivo o Hot) y en el otro se manda la misma señal, pero de forma invertida es decir, con un desfase de 180º (negativo o Cold), el tercer conductor sería la tierra de nuestra entrada de audio. 
 
 ##### En está imagen podéis ver el conexionado de los extremos del cable XLR
@@ -89,29 +89,36 @@
 #### Segundo switch: Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos si uno está muy cerca del otro, es posible que se solapen esto hace que las señales se anulen entre sí. Para que esto no pase la señal de un micrófono se desfasa 180º.
 
 ![sw2](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/sw2.PNG)
-
 ### b.-Preamplificación
+![preamp](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PREAMPLIFICACI%C3%93N.PNG) 
 
-####
+#### En está etapa como podéis ver contaremos con el INA217 el cual se compone interiormente por 3 amplificadores, su función principal es unir las dos señales La hot y cold para así solo optener una a la salida amplificada de está etapa.
 
+#### El INA217 es ideal para señales de audio de bajo nivel, como baja impedancia balanceada micrófonos. Muchos instrumentos industriales, médicos y de instrumentación Las aplicaciones también se benefician de su bajo nivel de ruido y amplio ancho de banda. Los circuitos de cancelación de distorsión únicos reducen la distorsión a niveles extremadamente bajos, incluso en alta ganancia. 
 
+###- Circuito de amplificación: Se basa en un amplificador no invertido.
+####La resistencia variable RV1 tiene una masa conectada. Cuando el cursor está en el medio de RV1, 50% de la trayectoria de RV1, las ondas de salida y entrada son las mismas, con ganancia = 1 o 0 dB.
 
-- Circuito de amplificación: Se basa en un amplificador no invertido.
+####Cuando el cursor se coloca en el 75% de la trayectoria RV1, la masa se acerca a la entrada positiva y la señal se cancela. Si los valores R1, RV1 y R2 tienen los valores correctos, como se muestra en la figura, colocando el cursor en esta posición, la señal de salida será la mitad de la entrada, la ganancia es = 0.5 o -6db.
+####Cuando coloca el cursor en el 25% de la trayectoria RV1, la masa se acerca a la entrada negativa. Cuando la señal se cancela en la entrada negativa, se amplificará en la salida. Ganancia = 2db-6db. 
 
-La resistencia variable RV1 tiene una masa conectada. Cuando el cursor está en el medio de RV1, 50% de la trayectoria de RV1, las ondas de salida y entrada son las mismas, con ganancia = 1 o 0 dB.
+![ina](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA217.PNG)
 
-Cuando el cursor se coloca en el 75% de la trayectoria RV1, la masa se acerca a la entrada positiva y la señal se cancela. Si los valores R1, RV1 y R2 tienen los valores correctos, como se muestra en la figura, colocando el cursor en esta posición, la señal de salida será la mitad de la entrada, la ganancia es = 0.5 o -6db.
+#### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito.
 
-Cuando coloca el cursor en el 25% de la trayectoria RV1, la masa se acerca a la entrada negativa. Cuando la señal se cancela en la entrada negativa, se amplificará en la salida. Ganancia = 2db-6db.
+### C-Módulo de tono
+![cc](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/M%C3%93DULO_TONO.PNG) 
+#### En está etapa todos los potenciómetros serán linéales.
+#### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5) podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal.
+![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
+#### De la misma manera en este circuito contamos con un potenciómetro adicional con el cual podremos balancear la señal en caso de que esté en el punto medio:
+#### -bajo-medio
+#### -medio-alto 
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/MEDIO_TONO.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/GR%C3%81FICO_TONO.PNG)
 
-![](RackMultipart20210205-4-pet1t6_html_d911d00d01c44544.png)
-
-- Circuito de filtro: la reactancia capacitiva disminuye con la frecuencia. Entonces habrá más voltaje en la entrada positiva del amplificador operacional, y la salida será el mismo voltaje.
-
-Juntando ambos circuitos, esta es la respuesta final que se consigue (aprox).
-
-![](RackMultipart20210205-4-pet1t6_html_8715f4feb5b659ad.png)
-
+#### En cuanto a las frecuencia que se adecua a cada etapa aquí tenéis un resumido esquema de estás fecuencias:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/tono_hz.PNG)
 FADER Y MÓDULO DE PANORAMA
 
 El volumen de la señal se controla con el fader VR1. Su cursor está conectado a la entrada positiva del amplificador operacional. El potenciómetro debe ser logarítmico, y el lado con mayor resistencia en el potenciómetro debe estar en la parte superior para igualar las variaciones de resistencia con las mayores diferencias de presión en volúmenes altos.
@@ -147,7 +154,8 @@ Nuestra caja midió lo siguiente:
 **3.- Componentes importantes/distintos**
 
 - Fader
-- Potenciómetros logarítmicos/lineales
+- Potenciómetros logarítmicos/lineales:
+Logarítmico:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. 
 - Switches
 
 **4.- Programas que hemos utilizado**
