@@ -123,10 +123,13 @@
 ![](https://images-na.ssl-images-amazon.com/images/I/61yl5gXcnzL._SX385_.jpg)
 ![](https://lh3.googleusercontent.com/proxy/sIc2U5EprCQRG51IeWl56NoaSJQsMe6T2gIRrHlYKl-wa-Pe4Nl_m6JJGJvIyH4Xhasr62orkr94oZTwfVpbkCgIuLREJWDwxM3w3SGPYs_j2BrtTi4nGQ)
 #### En está etapa todos los potenciómetros serán linéales.
-#### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks.  
+#### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks. 
+![](https://www.ecobadajoz.es/2606/potenciometro-de-plastico-10k-lineal-mod-p61020026.jpg) 
 ![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
 
-#### De la misma manera en este circuito contamos con un potenciómetro adicional de 1M, con el cual, podremos balancear la señal en caso de que esté en el punto medio:
+#### De la misma manera en este circuito contamos con un potenciómetro adicional de 1M:
+![](https://mundoelectronica.net/905-large_default/potenciometro-lineal-monovuelta-1m-200mw-eje-36x6mm-plastico.jpg)
+#### Con este potenciómetro podremos balancear la señal en caso de que esté en el punto medio:
 #### -bajo-medio
 #### -medio-alto 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/MEDIO_TONO.PNG)
