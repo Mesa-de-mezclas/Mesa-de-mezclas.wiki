@@ -85,7 +85,7 @@
 ![](RackMultipart20210205-4-pet1t6_html_7e812fab18ce96f4.jpg)
 
 ### En la preamplificación tenemos dos switches:
-
+![](https://lh3.googleusercontent.com/proxy/U8R-kC8FNKZ_UHuoRO9dYIgbRD8dxCAuUWR3rQgWbPv9Y3Vag0xpptAsUsug__7P4dRtKl2MGG1MUCVY57NkNQJ7Hi5lePomFsL8BWota-vb7FxbSyIh_22StZ5MQy0CEFtp6WL5ctodHS_XU3doG8N9HfblTvXI6Knhabfxnw)
 #### Primer switch: Se encarga de conmutar la señal. Si se quiere conectar un instrumento de línea, se activa el switch para el otro lado, la señal hot pasa por R5 y la señal cold pasa por R6, y además, se quedan Cold y hot conectados entre ellos. En esa configuración se consigue un desgaste de 20dB. O dicho de otra forma, a la hora de conectar un instrumento con una tensión mayor se activa una resistencia adicional para que nuestro circuito pueda soportarla.
 ![sw1](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/sw1.PNG)
 
@@ -102,6 +102,7 @@
 
 #### El INA217 es ideal para señales de audio de bajo nivel, como baja impedancia balanceada micrófonos. Muchos instrumentos industriales, médicos y de instrumentación Las aplicaciones también se benefician de su bajo nivel de ruido y amplio ancho de banda. Los circuitos de cancelación de distorsión únicos reducen la distorsión a niveles extremadamente bajos, incluso en alta ganancia. 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA_FOTO.PNG)
+![](https://www.ti.com/ds_dgm/images/fbd_sbos360f.gif)
 ###- Circuito de amplificación: Se basa en un amplificador no invertido.
 ####La resistencia variable RV1 tiene una masa conectada. Cuando el cursor está en el medio de RV1, 50% de la trayectoria de RV1, las ondas de salida y entrada son las mismas, con ganancia = 1 o 0 dB.
 
@@ -115,6 +116,12 @@
 ### C-Módulo de tono
 ![cc](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/M%C3%93DULO_TONO.PNG) 
 #### Para esté circuito necesitaremos 2 amplificadores operacionales un NE5534 y un TL072
+#### NE5534:
+![](https://images-na.ssl-images-amazon.com/images/I/31xBGOjAhlL._SX342_.jpg)
+![](https://lh3.googleusercontent.com/proxy/k8oEtUVUr1JYcjfNeOEl9LhDXrSurikn38Z2CgafiFh2vA2BfVOPOCDD0M38EXN1F6vaTJv5y0cCxldmrhrlFAKbHNyfzPNjWplEn_CMWgvr5cofWIbugSw)
+#### TL072:
+![](https://images-na.ssl-images-amazon.com/images/I/61yl5gXcnzL._SX385_.jpg)
+![](https://lh3.googleusercontent.com/proxy/sIc2U5EprCQRG51IeWl56NoaSJQsMe6T2gIRrHlYKl-wa-Pe4Nl_m6JJGJvIyH4Xhasr62orkr94oZTwfVpbkCgIuLREJWDwxM3w3SGPYs_j2BrtTi4nGQ)
 #### En está etapa todos los potenciómetros serán linéales.
 #### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks.  
 ![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
