@@ -209,10 +209,10 @@
 
 ### a.- Potenciómetros logarítmicos/lineales:
 ![](https://3.bp.blogspot.com/-Uc-tN4kcKL0/Vris5dQXSPI/AAAAAAAABrY/sLkZeoC7VJc/s400/p9.png)
-#### -Lineales(B): En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
+### -Lineales(B): En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
 #### Conexionado potenciómetro
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot.PNG)
-#### Logarítmicos(A):  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
+### -Logarítmicos(A):  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
 ![](https://www.cetronic.es/sqlcommerce/ficheros/dk_93/productos/451220008-1.jpg)
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot_log.PNG)
 
@@ -243,10 +243,16 @@ Salidas RCA     | 2 unid
 
 ## 6- Programas que hemos utilizado
 
-### Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer. 
-### Además, hay un apartado en el proteus donde podemos hacer una PCB y descargar todas las capas que compone el  archivo.
-### CircuitCam: Cuando hallamos descargado estas capas anteriormente mencionadas podremos unificarlas en esté programa y hacer alguna pequeña modificación como un recorte al rededor de la placa o poner alguna nomenclatura en la propia placa.  
-### LPKF: Es la fresadora que hemos usado, una vez unificado el archivo en el CircuitCam nos lo pasará a formato .LMD y entoncen podremos fresarlo en está maquina. 
+### Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/proteus.PNG) 
+![](https://i.postimg.cc/DzKKFRwX/Screenshot-2nn.png)
+####  Además, hay un apartado en el proteus donde podemos hacer una de una PCB y descargar todas las capas que compone el  archivo.
+
+![](https://file.pcbway.com/2014314175554866.jpg)
+### CircuitCam: Cuando hallamos descargado estas capas anteriormente mencionadas podremos unificarlas en esté programa y hacer alguna pequeña modificación como un recorte al rededor de la placa o poner alguna nomenclatura en la propia placa. 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.circuitcam.com%2Fhistory&psig=AOvVaw1ixivfgT63SunwmaXkjdJI&ust=1612793653621000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNCl29n61-4CFQAAAAAdAAAAABAD) 
+### LPKF: Es la fresadora que hemos usado, una vez unificado el archivo en el CircuitCam nos lo pasará a formato .LMD y entoncen podremos fresarlo en está maquina.
+![](https://img.directindustry.es/images_di/photo-g/9183-11896049.jpg) 
 
 #### Todos los Proteus que hemos utilizado están subidos también a esta plataforma, pero aun así explicaremos un poco como hemos hecho todo. También subiremos el instalador de Proteus.
 
