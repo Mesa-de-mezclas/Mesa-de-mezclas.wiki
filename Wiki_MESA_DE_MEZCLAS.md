@@ -190,15 +190,39 @@
 ### Fuente:
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/fuente.PNG)
 ### Link de compra:
-
+[https://es.rs-online.com/web/p/fuentes-de-alimentacion-de-modo-conmutado-smps-integradas/1227791/](https://es.rs-online.com/web/p/fuentes-de-alimentacion-de-modo-conmutado-smps-integradas/1227791/)
 ## 4- Prototipo y diseño del chasis
 ### Nuestra caja está echa parte de madera y parte de metacrilato.
 
 ### La parte  trasera, los 3 laterales son de metraquilato
-### La partes restantes es decir, el lateral superior y la parte delantera son de madera.
+#### -La partes restantes es decir, el lateral superior y la parte delantera son de madera.
 #### -El lateral superior tiene los conectores  de alimentación y el interruptor
-##### Entrada
-#### - En la parte delantera tendrá los conectores XLR/Jack(3unid), Switches(4unid), Salidas RCA(2unid) más todos los potencimetros anteriormente mencionados:10K log(3 unid), 10K lineal (12 unid), Faders(5 unid), 1M lineal(3 unid), 47K tamden log o lin (1 unid).
+##### COMPONENTES MÁS IMPORTANTES
+COMPONENTES | Cantidad |
+------------ | ------------ 
+POTENCIMÉTROS LINEALES 10K | 12 unid
+POTENCIMÉTROS LINEALES 1M| 3 unid
+POTENCIMÉTROS LOG 10k | 3 unid
+POTENCIMÉTRO Tamdem/lin 47K | 1 unid
+FADERS    10k         | 5 unid
+SWITCHES              | 6 unid
+AMPLIFICADOR INA217  | 3 unid  
+AMPLIFICADOR NE5534 |
+AMPLIFICADOR TL072 |
+AMPLIFICADOR LM1458 |
+AMPLIFICADOR NE5532 |
+TRANSISTOR   BC549 |
+Elikatze iturria | IN 230V OUT 5V 2,5A | 2 | 7,69€ | 15,38€
+Erresistentziak | 220 ohm | 16 | 0,02€ | 4,01€
+PCB xafla | Aurpegi bat | 2 | 0,59€ | 10,99€
+Sensorea | 5V | 4 | 0,92€ | 4,60€
+Led | 1,8V-2V | 8 | 0,06€ | 5,99€
+Sakagailua | 250V/5A | 8 | 4,01€ | 32,08€
+Elementua | Lana | Orduak | Prezioa orduko | Guztira
+M.O. | Hardware & Software | 90 | 8€ | 720€
+ | | | | Totala: | 899,53€
+
+#### - En la parte delantera tendrá los conectores XLR/Jack(3unid), Switches(4unid), Salidas RCA(2unid) más todos los potencimetros anteriormente mencionados:, 
 
 #### Estás serían las medidas de nuestra caja:
 
