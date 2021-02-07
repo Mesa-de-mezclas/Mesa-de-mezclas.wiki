@@ -185,9 +185,10 @@
 #### -Rojo:Señal
 #### -Negro:GND
 ## 3-Fuente de alimentación:
-## Nosotros hemos calculado que nuestro circuito tiene un consumo de menos de 1A y que su alimentación es de +15v y -15V.
+### Nosotros hemos calculado que nuestro circuito tiene un consumo de menos de 1A y que su alimentación es de +15v y -15V.
 ### Con estos datos hemos comprado una fuente de alimentación a su medida
 ### Fuente:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/fuente.PNG)
 ### Link de compra:
 
 ## 4- Prototipo y diseño del chasis
