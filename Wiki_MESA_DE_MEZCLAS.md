@@ -7,8 +7,9 @@
 ### Antes de profundizar en nuestro proyecto aquí tenéis la introducción de lo que vamos a ver:
 
 ![Mesa](https://www.softzone.es/app/uploads-softzone.es/2019/10/Mesa-de-mezclas-DJ.jpg)
+# Introdución
 
-## 1.- Introducción
+## 1.- Presentación General
 
 ## 2.- Cómo funciona una mesa de mezclas (con sus partes)
 
@@ -50,11 +51,11 @@
 
 ### *
 
-## 1.- Introducción
+## 1.- Presentación General
 
 ### Este proyecto ha sido desarrollado por alumnos de Mantenimiento Electrónico de Don Bosco (Errenteria). El proyecto tuvo inicio a mediados de Diciembre del 2020 y finalizo a mediados de Febrero del 2021.
 
-### Esta mesa está alimentada a +15V y -15V  y tendrá un overload por si hay alguna sobrecarga. La mesa se compone de 3 canales de audio con entradas Jac y XLR cada una.
+### Esta mesa está alimentada a +15V y -15V  y tendrá un overload por si hay alguna sobrecarga además de un master. La mesa se compone de 3 canales de audio con entradas Jac y XLR cada una y salidas RCA en el Master.
 
 ### En cuanto a su chasis se hizo de parte de madera y parte metacrilato de 8mm de ancho.
 
