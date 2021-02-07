@@ -98,10 +98,10 @@
 ### b.-Preamplificación
 ![preamp](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PREAMPLIFICACI%C3%93N.PNG) 
 
-#### En está etapa como podéis ver contaremos con el INA217 el cual se compone interiormente por 3 amplificadores, su función principal es unir las dos señales La hot y cold para así solo optener una a la salida amplificada de está etapa.
+#### En está etapa como podéis ver contaremos con el INA217 o tambien llamado amplificador instrumental, el cual, se compone interiormente por 3 amplificadores, su función principal es unir las dos señales La hot y cold para así solo optener una a la salida amplificada de está etapa.
 
 #### El INA217 es ideal para señales de audio de bajo nivel, como baja impedancia balanceada micrófonos. Muchos instrumentos industriales, médicos y de instrumentación Las aplicaciones también se benefician de su bajo nivel de ruido y amplio ancho de banda. Los circuitos de cancelación de distorsión únicos reducen la distorsión a niveles extremadamente bajos, incluso en alta ganancia. 
-
+![](http://i.ebayimg.com/images/g/b74AAOSwUFxd-TTP/s-l500.jpg)
 ###- Circuito de amplificación: Se basa en un amplificador no invertido.
 ####La resistencia variable RV1 tiene una masa conectada. Cuando el cursor está en el medio de RV1, 50% de la trayectoria de RV1, las ondas de salida y entrada son las mismas, con ganancia = 1 o 0 dB.
 
