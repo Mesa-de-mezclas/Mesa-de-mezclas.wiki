@@ -250,7 +250,8 @@ Salidas RCA     | 2 unid
 
 ![](https://file.pcbway.com/2014314175554866.jpg)
 ### CircuitCam: Cuando hallamos descargado estas capas anteriormente mencionadas podremos unificarlas en esté programa y hacer alguna pequeña modificación como un recorte al rededor de la placa o poner alguna nomenclatura en la propia placa. 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.circuitcam.com%2Fhistory&psig=AOvVaw1ixivfgT63SunwmaXkjdJI&ust=1612793653621000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNCl29n61-4CFQAAAAAdAAAAABAD) 
+![](https://circuitcam.com/sites/circuitcam.eu/themes/circuitcam/logo.png) 
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/CIRCUIT.PNG)
 ### LPKF: Es la fresadora que hemos usado, una vez unificado el archivo en el CircuitCam nos lo pasará a formato .LMD y entoncen podremos fresarlo en está maquina.
 ![](https://img.directindustry.es/images_di/photo-g/9183-11896049.jpg) 
 
