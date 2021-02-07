@@ -118,6 +118,7 @@
 #### En está etapa todos los potenciómetros serán linéales.
 #### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks.  
 ![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
+![](https://radioslibres.net/wp-content/uploads/2019/09/analfatecnicos-4.jpg)
 #### De la misma manera en este circuito contamos con un potenciómetro adicional de 1M, con el cual, podremos balancear la señal en caso de que esté en el punto medio:
 #### -bajo-medio
 #### -medio-alto 
