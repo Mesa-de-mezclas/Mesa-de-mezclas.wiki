@@ -25,26 +25,26 @@
 
 ### f-Master
 ### g-Salida circuito
-
-## 3.-Prototipo y diseño del chasis
+## 3.-Fuente de alimentación 
+## 4.-Prototipo y diseño del chasis
 
 ### a-Planos y medidas
 ### b-Materiales
 
-## 4.- Componentes importantes/distintos
+## 5.- Componentes importantes/distintos
 ### a-Potenciómetros
 ### b-Conmutadores
 
-## 5.- Programas que hemos utilizado
+## 6.- Programas que hemos utilizado
 
 ### a-Proteus
 ### b-Circuit Cam
 
-## 6.- Como hicimos el proyecto
+## 7.- Como hicimos el proyecto
 
-## 7.- Futuras mejoras
+## 8.- Futuras mejoras
 
-## 8.- Conclusiones
+## 9- Conclusiones
 ### *
 
 ### *
@@ -178,22 +178,31 @@
 #### Al final de este circuito también disponemos con dos fadders los cuales, le van ha dar o quitar prioridad auditiva a cada entrada L o R independientemente.
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/Master.PNG)
 ### g.-Salida Circuito:
-#### La salida de nuestro circuito será mediante conectores RCA. El conexionado se haría de esta forma:
+### La salida de nuestro circuito será mediante conectores RCA. El conexionado se haría de esta forma:
+##### RCA:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/RCA.PNG)
 ![](https://img-aws.ehowcdn.com/750x500/cpi.studiod.com/ehowmedia/a04/nk/c4/solder-rca-connectors-1.2-800x800.jpg)
 #### -Rojo:Señal
 #### -Negro:GND
-## 3- Prototipo y diseño del chasis
+## 3-Fuente de alimentación:
+## Nosotros hemos calculado que nuestro circuito tiene un consumo de menos de 1A y que su alimentación es de +15v y -15V.
+### Con estos datos hemos comprado una fuente de alimentación a su medida
+### Fuente:
+### Link de compra:
+
+## 4- Prototipo y diseño del chasis
 ### Nuestra caja está echa parte de madera y parte de metacrilato.
 
 ### La parte  trasera, los 3 laterales son de metraquilato
 ### La partes restantes es decir, el lateral superior y la parte delantera son de madera.
 #### -El lateral superior tiene los conectores  de alimentación y el interruptor
+##### Entrada
 #### - En la parte delantera tendrá los conectores XLR/Jack(3unid), Switches(4unid), Salidas RCA(2unid) más todos los potencimetros anteriormente mencionados:10K log(3 unid), 10K lineal (12 unid), Faders(5 unid), 1M lineal(3 unid), 47K tamden log o lin (1 unid).
 
 #### Estás serían las medidas de nuestra caja:
 
 
-## 3.- Componentes importantes/distintos
+## 5- Componentes importantes/distintos
 
 ### a.- Potenciómetros logarítmicos/lineales:
 #### Logarítmicos:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
@@ -202,7 +211,7 @@
 ### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
 #### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
 
-## 4.- Programas que hemos utilizado
+## 6- Programas que hemos utilizado
 
 ### Proteus: con este programa podremos crear los diferentes circuitos que necesitamos y podremos simularlos en el. De esta forma podremos comprobar de antemano posibles fallos que pueden aparecer. 
 ### Además, hay un apartado en el proteus donde podemos hacer una PCB y descargar todas las capas que compone el  archivo.
@@ -267,7 +276,7 @@
 #### 14-Por último aislamos todas las capas dándole al botón indicado en azul, y guardamos nuestro proyecto dándole al botón indicado en morado. Se nos formarán dos archivos, pero el que se usa para la LPKF es el archivo .LMD
 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/10.PNG)
-## 5.- Como hicimos el proyecto
+## 7- Como hicimos el proyecto
 ### 1-Inicialmente nos hicimos una planificación del proyecto
 ### 2-El siguiente paso fue hacer las simulaciones en proteus de la estapas y partes individuales del canal y demás circuitos cómo, el máster y el overload.
 ### 3-Cuando todas las simulaciones funcionen se realizarán las PCBs de cada circuito, tomando en cuenta que queríamos que los potenciómetros y Swiches no estuvieran en la propia placa y así que ocupara menos espacio la placa.
@@ -276,9 +285,9 @@
 ### 6- Después de haberse fresado faltaría soldar correctamente cada componente a la placa, evitando lo mínimos cortos y puentes posibles.
 ### 7- Después de soldarlo todo correctamente lo conectaríamos a la fuente correctamente y miraríamos los posibles errores que puedan suceder corrigiendo con paciencia uno por uno.
 
-## 6.- Fotos de nuestro prototipo final
+## 8- Fotos de nuestro prototipo final
 
-## 7.- Futuras mejoras
+## 9- Futuras mejoras
 
 ### Mediante este apartado explicaremos los cambios que se podrían hacer para tener una mejor funcionalidad del proyecto.
 
