@@ -165,6 +165,7 @@
 ![](https://www.baudaeletronica.com.br/media/catalog/product/cache/1/image/800x/9df78eab33525d08d6e5fb8d27136e95/l/m/lm1458.jpg)
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/LM1458.PNG)
 ##### BC549: 
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BC549.PNG)
 ### f.-Master:
 #### Para está etapa necesitaremos dos amplificadores NE5532, un potenciómetro(a poder ser logarítmico) de 47K y dos faders a su salida de 10ks.
 #### Este circuito es esencial para que esto lo podamos llamar mesa de mezclas, es la ultima etapa, al unir todas las salidas de los canales, por una parte el oído derecho Right(R) y por otra parte el oido izquierdo Left(L). 
