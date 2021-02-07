@@ -57,7 +57,7 @@
 
 ### Esta mesa está alimentada a +15V y -15V  y tendrá un overload por si hay alguna sobrecarga además de un master. La mesa se compone de 3 canales de audio con entradas Jac y XLR cada una y salidas RCA en el Master.
 
-### En cuanto a su chasis se hizo de parte de madera y parte metacrilato de 8mm de ancho.
+### En cuanto a su chasis se hizo de parte de madera y parte metacrilato.
 
 ## 2.- Cómo funciona una mesa de mezclas (con sus partes)
 
