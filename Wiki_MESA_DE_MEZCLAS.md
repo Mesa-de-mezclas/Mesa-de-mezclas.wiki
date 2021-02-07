@@ -65,7 +65,7 @@
 
 ### Conexionado entradas:
 ![ENTRADA_AUDIO](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/ENTRADA_AUDIO.PNG)
-#### Para el micrófono se ha puesto un conector XLR o Jac ya que son para insertar cables con señal balanceada, es decir, el bus tiene tres conectores. En un conductor se manda la señal de audio (positivo o Hot) y en el otro se manda la misma señal, pero de forma invertida es decir, con un desfase de 180º (negativo o Cold), el tercer conductor sería la tierra de nuestra entrada de audio. 
+### Para el micrófono se ha puesto un conector XLR o Jac ya que son para insertar cables con señal balanceada, es decir, el bus tiene tres conectores. En un conductor se manda la señal de audio (positivo o Hot) y en el otro se manda la misma señal, pero de forma invertida es decir, con un desfase de 180º (negativo o Cold), el tercer conductor sería la tierra de nuestra entrada de audio. 
 #### Nuestro conector:
 ![](https://quecamarareflex.com/wp-content/uploads/2019/11/sonido-conectores-niveles-cables.jpg)
 ##### En está imagen podéis ver el conexionado de los extremos del cable XLR
@@ -86,19 +86,21 @@
 
 ### En la preamplificación tenemos dos switches:
 ![](https://lh3.googleusercontent.com/proxy/U8R-kC8FNKZ_UHuoRO9dYIgbRD8dxCAuUWR3rQgWbPv9Y3Vag0xpptAsUsug__7P4dRtKl2MGG1MUCVY57NkNQJ7Hi5lePomFsL8BWota-vb7FxbSyIh_22StZ5MQy0CEFtp6WL5ctodHS_XU3doG8N9HfblTvXI6Knhabfxnw)
-#### Primer switch: Se encarga de conmutar la señal. Si se quiere conectar un instrumento de línea, se activa el switch para el otro lado, la señal hot pasa por R5 y la señal cold pasa por R6, y además, se quedan Cold y hot conectados entre ellos. En esa configuración se consigue un desgaste de 20dB. O dicho de otra forma, a la hora de conectar un instrumento con una tensión mayor se activa una resistencia adicional para que nuestro circuito pueda soportarla.
+### Primer switch: 
+#### Se encarga de conmutar la señal. Si se quiere conectar un instrumento de línea, se activa el switch para el otro lado, la señal hot pasa por R5 y la señal cold pasa por R6, y además, se quedan Cold y hot conectados entre ellos. En esa configuración se consigue un desgaste de 20dB. O dicho de otra forma, a la hora de conectar un instrumento con una tensión mayor se activa una resistencia adicional para que nuestro circuito pueda soportarla.
 ![sw1](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/sw1.PNG)
 
 
 
-#### Segundo switch: Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos si uno está muy cerca del otro, es posible que se solapen esto hace que las señales se anulen entre sí. Para que esto no pase la señal de un micrófono se desfasa 180º.
+### Segundo switch: 
+#### Se encarga de hacer la suma de las señales la de entrada hot y la entrada cold (con un desfase de 180º). Si hay dos micrófonos si uno está muy cerca del otro, es posible que se solapen esto hace que las señales se anulen entre sí. Para que esto no pase la señal de un micrófono se desfasa 180º.
 
 ![sw2](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/sw2.PNG)
 ![](https://www.redmaule.com/diarios_en_red/site/artic/20200120/imag/foto_0000000420200120113844/microfonos-escenario-concierto-sobre-fondo-ilum.jpg)
 ### b.-Preamplificación
 ![preamp](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PREAMPLIFICACI%C3%93N.PNG) 
 
-#### En está etapa como podéis ver contaremos con el INA217 o tambien llamado amplificador instrumental, el cual, se compone interiormente por 3 amplificadores, su función principal es unir las dos señales La hot y cold para así solo optener una a la salida amplificada de está etapa.
+### En está etapa como podéis ver contaremos con el INA217 o tambien llamado amplificador instrumental, el cual, se compone interiormente por 3 amplificadores, su función principal es unir las dos señales La hot y cold para así solo optener una a la salida amplificada de está etapa.
 
 #### El INA217 es ideal para señales de audio de bajo nivel, como baja impedancia balanceada micrófonos. Muchos instrumentos industriales, médicos y de instrumentación Las aplicaciones también se benefician de su bajo nivel de ruido y amplio ancho de banda. Los circuitos de cancelación de distorsión únicos reducen la distorsión a niveles extremadamente bajos, incluso en alta ganancia. 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA_FOTO.PNG)
@@ -111,18 +113,18 @@
 
 ![ina](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA217.PNG)
 
-#### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito. Este potenciómetro tendrá que ser de 10 Ks.
+### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito. Este potenciómetro tendrá que ser de 10 Ks.
 ![](https://i.ebayimg.com/images/g/WY4AAOSwYf9bAlEn/s-l300.jpg)
 ### C-Módulo de tono
 ![cc](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/M%C3%93DULO_TONO.PNG) 
-#### Para esté circuito necesitaremos 2 amplificadores operacionales un NE5534 y un TL072
+### Para esté circuito necesitaremos 2 amplificadores operacionales un NE5534 y un TL072
 #### NE5534:
 ![](https://images-na.ssl-images-amazon.com/images/I/31xBGOjAhlL._SX342_.jpg)
 ![](https://lh3.googleusercontent.com/proxy/k8oEtUVUr1JYcjfNeOEl9LhDXrSurikn38Z2CgafiFh2vA2BfVOPOCDD0M38EXN1F6vaTJv5y0cCxldmrhrlFAKbHNyfzPNjWplEn_CMWgvr5cofWIbugSw)
 #### TL072:
 ![](https://images-na.ssl-images-amazon.com/images/I/61yl5gXcnzL._SX385_.jpg)
 ![](https://lh3.googleusercontent.com/proxy/sIc2U5EprCQRG51IeWl56NoaSJQsMe6T2gIRrHlYKl-wa-Pe4Nl_m6JJGJvIyH4Xhasr62orkr94oZTwfVpbkCgIuLREJWDwxM3w3SGPYs_j2BrtTi4nGQ)
-#### En está etapa todos los potenciómetros serán linéales.
+### En está etapa todos los potenciómetros serán linéales.
 #### En esta etapa según la señal que recibamos bien sea de altos(Rv7), medios(Rv6) o bajos(Rv5)  podremos balancear la señal a la mejor calidad auditiva según a cuanta frecuencia esté llegando nuestra señal. Estos potenciómetros serán de 10Ks. 
 ![](https://www.ecobadajoz.es/2606/potenciometro-de-plastico-10k-lineal-mod-p61020026.jpg) 
 ![s](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BAJOS_MEDIOS_AGUDOS.PNG)
