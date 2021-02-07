@@ -167,6 +167,7 @@
 ##### BC549: 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BC549.PNG)
 ### f.-Master:
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/Master.PNG)
 ### Para está etapa necesitaremos 2 amplificadores NE5532, un potenciómetro tandem o doble(a poder ser logarítmico) de 47K y dos faders a su salida de 10ks.
 ##### NE5532:
 ![](https://www.eeeshopbd.com/wp-content/uploads/2019/10/NE5532-Op-Amp-.jpg)
@@ -175,8 +176,9 @@
 ![](https://www.cetronic.es/sqlcommerce/ficheros/dk_93/productos/452047013-1.jpg)
 #### Este circuito es esencial para que esto lo podamos llamar mesa de mezclas, es la ultima etapa, al unir todas las salidas de los canales, por una parte el oído derecho Right(R) y por otra parte el oido izquierdo Left(L). 
 #### Además de unir todos los canales manipula la ganancia de las entradas L y R en el circuito a través de un potenciómetro tándem.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/TAMDEM_ESQUEMA.PNG)
 #### Al final de este circuito también disponemos con dos fadders los cuales, le van ha dar o quitar prioridad auditiva a cada entrada L o R independientemente.
-![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/Master.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/L_R_GRAFICO.PNG)
 ### g.-Salida Circuito:
 ### La salida de nuestro circuito será mediante conectores RCA. El conexionado se haría de esta forma:
 ##### RCA:
@@ -197,6 +199,28 @@
 ### La parte  trasera, los 3 laterales son de metraquilato
 #### -La partes restantes es decir, el lateral superior y la parte delantera son de madera.
 #### -El lateral superior tiene los conectores  de alimentación y el interruptor
+
+
+#### Estás serían las medidas de nuestra caja:
+
+
+## 5- Componentes importantes/distintos
+
+### a.- Potenciómetros logarítmicos/lineales:
+![](https://3.bp.blogspot.com/-Uc-tN4kcKL0/Vris5dQXSPI/AAAAAAAABrY/sLkZeoC7VJc/s400/p9.png)
+#### -Lineales: En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
+#### Conexionado potenciómetro
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot.PNG)
+#### Logarítmicos:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
+![](https://www.cetronic.es/sqlcommerce/ficheros/dk_93/productos/451220008-1.jpg)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot_log.PNG)
+
+
+
+### b.- Fadder: Estos potenciómetros también son logarítmicos pero su patillaje es distinto. A la hora del conexionado es otro apartado a tomar en cuenta.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/fadeee.PNG)
+### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
+#### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
 ##### COMPONENTES MÁS IMPORTANTES
 COMPONENTES | Cantidad |
 ------------ | ------------ 
@@ -210,31 +234,10 @@ AMPLIFICADOR INA217  | 3 unid
 AMPLIFICADOR NE5534 | 6 unid
 AMPLIFICADOR TL072 | 3 unid
 AMPLIFICADOR LM1458 | 3 unid
-AMPLIFICADOR NE5532 | 
-TRANSISTOR   BC549 |
-Elikatze iturria | IN 230V OUT 5V 2,5A | 2 | 7,69€ | 15,38€
-Erresistentziak | 220 ohm | 16 | 0,02€ | 4,01€
-PCB xafla | Aurpegi bat | 2 | 0,59€ | 10,99€
-Sensorea | 5V | 4 | 0,92€ | 4,60€
-Led | 1,8V-2V | 8 | 0,06€ | 5,99€
-Sakagailua | 250V/5A | 8 | 4,01€ | 32,08€
-Elementua | Lana | Orduak | Prezioa orduko | Guztira
-M.O. | Hardware & Software | 90 | 8€ | 720€
- | | | | Totala: | 899,53€
-
-#### - En la parte delantera tendrá los conectores XLR/Jack(3unid), Switches(4unid), Salidas RCA(2unid) más todos los potencimetros anteriormente mencionados:, 
-
-#### Estás serían las medidas de nuestra caja:
-
-
-## 5- Componentes importantes/distintos
-
-### a.- Potenciómetros logarítmicos/lineales:
-#### Logarítmicos:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
-#### -Lineales: En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
-### b.- Fadder: Estos potenciómetros también son logarítmicos pero su patillaje es distinto. A la hora del conexionado es otro apartado a tomar en cuenta.
-### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
-#### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
+AMPLIFICADOR NE5532 | 1 unid 
+TRANSISTOR   BC549 |  3 unid
+Entradas XLR/Jack            | 3unid
+Salidas RCA     | 2 unid
 
 ## 6- Programas que hemos utilizado
 
