@@ -167,7 +167,12 @@
 ##### BC549: 
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/BC549.PNG)
 ### f.-Master:
-#### Para está etapa necesitaremos dos amplificadores NE5532, un potenciómetro(a poder ser logarítmico) de 47K y dos faders a su salida de 10ks.
+### Para está etapa necesitaremos 2 amplificadores NE5532, un potenciómetro tandem o doble(a poder ser logarítmico) de 47K y dos faders a su salida de 10ks.
+##### NE5532:
+![](https://www.eeeshopbd.com/wp-content/uploads/2019/10/NE5532-Op-Amp-.jpg)
+![](https://www.eleccircuit.com/wp-content/uploads/2018/12/pin-configurations-of-ne5532.jpg)
+##### Potenciómetro tandem: 
+![](https://www.cetronic.es/sqlcommerce/ficheros/dk_93/productos/452047013-1.jpg)
 #### Este circuito es esencial para que esto lo podamos llamar mesa de mezclas, es la ultima etapa, al unir todas las salidas de los canales, por una parte el oído derecho Right(R) y por otra parte el oido izquierdo Left(L). 
 #### Además de unir todos los canales manipula la ganancia de las entradas L y R en el circuito a través de un potenciómetro tándem.
 #### Al final de este circuito también disponemos con dos fadders los cuales, le van ha dar o quitar prioridad auditiva a cada entrada L o R independientemente.
