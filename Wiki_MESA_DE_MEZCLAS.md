@@ -315,9 +315,19 @@ Salidas RCA     | 2 unid
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/10.PNG)
 ## 7- Como hicimos el proyecto
 ### 1-Inicialmente nos hicimos una planificación del proyecto
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PLANING.PNG)
 ### 2-El siguiente paso fue hacer las simulaciones en proteus de la estapas y partes individuales del canal y demás circuitos cómo, el máster y el overload.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/CANAL_GENERAL.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/MASTER%20GENERAL.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/OVELOAD%20GENERAL.PNG)
 ### 3-Cuando todas las simulaciones funcionen se realizarán las PCBs de cada circuito, tomando en cuenta que queríamos que los potenciómetros y Swiches no estuvieran en la propia placa y así que ocupara menos espacio la placa.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PCB%20CANAL.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PCB%20MASTER.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/PCB%20OVERLOAD.PNG)
 ### 4-Habiendo echo todos los diseños, importaremos las distintas capas de cada placa al Circuit Cam.
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/CIRCUIT_CANAL.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/CIRCUIT_MASTER.PNG)
+![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/CIRCUIT_OVERLOAD.PNG)
 ### 5-Una vez obtenido el LMD del Circuit Cam fresaríamos la placa en el LPKF.
 ### 6- Después de haberse fresado faltaría soldar correctamente cada componente a la placa, evitando lo mínimos cortos y puentes posibles.
 ### 7- Después de soldarlo todo correctamente lo conectaríamos a la fuente correctamente y miraríamos los posibles errores que puedan suceder corrigiendo con paciencia uno por uno.
@@ -329,15 +339,15 @@ Salidas RCA     | 2 unid
 ### Mediante este apartado explicaremos los cambios que se podrían hacer para tener una mejor funcionalidad del proyecto.
 
 ### a.-WIFI/Bluetooth: Pensamos que la mesa podría tener incorporada un chip de Wifi o Bluetooth para así conectar el móvil a la mesa y poner la música que uno quiera.
-
+![](https://www.ibizasound.es/modules//smartblog/images/11-single-default.jpg)
 ### b.- Fuente de alimentación Phantom: La mesa de mezclas tiene un preamplificador. Para alimentar este preamplificador se puede usar el phantom power que proviene de una unidad externa. La idea detrás de esto es que la mesa no necesite una fuente de alimentación propia, haciendo además que disminuya el tamaño, el peso y la practicidad general de la mesa. La denominación proviene del hecho de que la alimentación es «invisible» es decir que se encuentra dentro del dispositivo al que vamos a conectar la mesa y no por fuera o como parte de la mesa.
-
+![](https://www.audio-technica.com/es-us/media/catalog/product/cache/aee8318de9d8e245b6b604605849c7dc/c/p/cp8506_01.png)
 ### c.-Poner un conector USB: Se podría añadir a la mesa un conector USB.
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSi7y3uH1tEaec26_hcp_16PZdjzfGF0zE8L56kNKDIlbIKgpsh-QzfkH3oipn4GyHLV6ycw&usqp=CAc)
 ### d.- Carcasa de fuera de madera: La carcasa para la mesa de mezclas, en nuestro proyecto se hizo de aluminio, aunque en un principio nuestra idea fue hacerla de madera, ya que no es conductora, y además la mesa quedaría con un estilo más clásico. También tuvimos la idea de imprimir la carcasa en una impresora 3D, pero no tuvimos tiempo suficiente para aprender a diseñar la caja en el programa 3D y para imprimirla. Todas las mesas que veíamos en internet eran de plástico o de algún metal, con un estilo moderno, así que al final decidimos hacerla de aluminio, y lo más parecido al resto de mesas que se venden.
 
 ## 8.- Conclusiones:
 
 ### Espero que este proyecto y su planteamiento os haya gustado. Os animamos a meteros en este mundo de jugar con el audio y las señales, puesto que es muy divertido y apasionante.
-
+![](https://www.grupomotiva.es/wp-content/uploads/2018/05/700_FO44921268_e15135a8cbdffad7ff87122357149255.jpg)
 
