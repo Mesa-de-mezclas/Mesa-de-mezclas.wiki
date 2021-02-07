@@ -199,6 +199,7 @@
 ### La parte  trasera, los 3 laterales son de metraquilato
 #### -La partes restantes es decir, el lateral superior y la parte delantera son de madera.
 #### -El lateral superior tiene los conectores  de alimentación y el interruptor
+#### En la parte superior tenemos: Switches, potenciómetros, Fadder , Entradas Jack/XLR y salidas RCA
 
 
 #### Estás serían las medidas de nuestra caja:
@@ -208,19 +209,20 @@
 
 ### a.- Potenciómetros logarítmicos/lineales:
 ![](https://3.bp.blogspot.com/-Uc-tN4kcKL0/Vris5dQXSPI/AAAAAAAABrY/sLkZeoC7VJc/s400/p9.png)
-#### -Lineales: En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
+#### -Lineales(B): En estos potenciómetros la resistencia es igual hacia ambas direcciones, hay que tomar en cuenta que el decremento de el valor de la resistencia se produzca da de izquierda a derecha y no al revés.
 #### Conexionado potenciómetro
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot.PNG)
-#### Logarítmicos:  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
+#### Logarítmicos(A):  Estos potenciómetros se caracterizan por ser exclusivos para el audio puesto que se comportan de la misma forma que un oído humano. En tensiones bajas la resistencia sería alta y en tensiones altas la resistencia sería baja. Puesto que el oído humano diferencia mejor el volumen alto al bajo. Por lo tanto la resistencia no es igual a ambos lados y esto es una cosa que hay que tener en cuenta a la hora de hacer el conexionado de los potenciómetros a la placa.
 ![](https://www.cetronic.es/sqlcommerce/ficheros/dk_93/productos/451220008-1.jpg)
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/pot_log.PNG)
 
-
-
 ### b.- Fadder: Estos potenciómetros también son logarítmicos pero su patillaje es distinto. A la hora del conexionado es otro apartado a tomar en cuenta.
 ![](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/fadeee.PNG)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8tHVVdpEUYAHuWVtubn27rbdienan6Q88aw&usqp=CAU)
 ### c.- Switches: Los Switches del esquema y los físicos tienen un orden de patillaje lógico pero no es el mismo por lo tanto es otro apartado a tomar en cuenta. 
-#### Su funcionamiento sería el siguiente, un Swich se compone de 6 pine. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
+#### Su funcionamiento sería el siguiente, un Swich se compone de 6 pines. Cuando tu activas el interruptor los dos pines paralelos del lado opuesto se activan y salen cada uno por el pin contiguo del medio. Al cambiar de dirección el interruptor pararían los pines paralelos del otro lado opuesto por los pin contiguo del medio.
+![](http://www.geekbotelectronics.com/wp-content/uploads/2015/06/Switch-de-palanca-mts-202-458x458.jpg)
+![](http://www.geekbotelectronics.com/wp-content/uploads/2015/06/switch2p2t_diagrama.png)
 ##### COMPONENTES MÁS IMPORTANTES
 COMPONENTES | Cantidad |
 ------------ | ------------ 
