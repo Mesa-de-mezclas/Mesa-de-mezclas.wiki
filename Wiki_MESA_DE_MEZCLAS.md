@@ -111,7 +111,7 @@
 ![ina](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/INA217.PNG)
 
 #### En está etapa también es importante añadir que contamos con un potenciómetro. Pero no es un potenciómetro cualquiera sino uno logarítmico. Este tipo de potenciómetros los explicaremos con más detalle en componentes importes de nuestro circuito. Este potenciómetro tendrá que ser de 10 Ks.
-![](https://cpc.farnell.com/productimages/standard/en_GB/1684824-40.jpg)
+![](https://i.ebayimg.com/images/g/WY4AAOSwYf9bAlEn/s-l300.jpg)
 ### C-Módulo de tono
 ![cc](https://github.com/Mesa-de-mezclas/Mesa-de-mezclas/blob/main/Im%C3%A1genes/M%C3%93DULO_TONO.PNG) 
 #### Para esté circuito necesitaremos 2 amplificadores operacionales un NE5534 y un TL072
